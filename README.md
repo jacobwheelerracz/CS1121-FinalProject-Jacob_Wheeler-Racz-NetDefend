@@ -16,7 +16,7 @@ Activity log
 
 **How to compile**
 
-Put NetDefendMain.cpp in a folder, open a terminal in that folder, and run:
+Put NetDefendMain.cpp in a folder named NetDefend, open a terminal in that folder, and run:
 
 g++ -std=c++17 -Wall -o netdefend NetDefendMain.cpp
 
