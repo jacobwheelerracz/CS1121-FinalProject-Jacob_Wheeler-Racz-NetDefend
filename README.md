@@ -28,6 +28,7 @@ run(optional): NetDefend --load FILENAME.txt(plain text file)- Uploads a user cr
 
 
 **Network Files Example**
+
 Devices: (DEVICE id name type risk)
 DEVICE 1 Router-A router 3
 DEVICE 2 Web-1 server 6
